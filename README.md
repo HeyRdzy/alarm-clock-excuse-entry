@@ -10,12 +10,13 @@ Max 100 characters, spoken by the clock itself.
 
 ## The entry
 
-> You snoozed me 9 times, so I snoozed you back. Your job called. I hung up.
+> You snoozed me 9 times, so I snoozed you back. Your boss called 9 times. I told him you quit.
 
-74 characters. The joke: the clock takes the owner's 9 snoozes as its orders
-and pays them back in kind — then escalates. It doesn't just mirror the snooze,
-it actively sabotages the owner: the job called, and the clock hung up. Revenge
-with a second, specific sting, instead of a passive lullaby.
+93 characters. The joke: the clock takes the owner's 9 snoozes as its orders
+and pays them back in kind — then escalates. The boss is a named victim (not a
+generic "job"), the escalation is irreversible (the clock quit on the owner's
+behalf), and the 9 finally pays off numerically: the boss called once per
+snooze, mirroring the setup. Revenge with a specific, un-undoable sting.
 
 ## Run
 
