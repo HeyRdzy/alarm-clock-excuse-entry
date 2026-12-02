@@ -10,11 +10,12 @@ Max 100 characters, spoken by the clock itself.
 
 ## The entry
 
-> You snoozed me 9 times, so I stopped being your alarm and became your lullaby.
+> You snoozed me 9 times, so I snoozed you back. Your job called. I hung up.
 
-78 characters. The joke: the clock takes the owner's 9 snoozes as its orders,
-does the machine-logic thing — and reverses its own job. The thing whose only job
-is waking you up becomes the thing that puts you to sleep.
+74 characters. The joke: the clock takes the owner's 9 snoozes as its orders
+and pays them back in kind — then escalates. It doesn't just mirror the snooze,
+it actively sabotages the owner: the job called, and the clock hung up. Revenge
+with a second, specific sting, instead of a passive lullaby.
 
 ## Run
 
